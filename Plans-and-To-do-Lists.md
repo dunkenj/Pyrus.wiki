@@ -13,4 +13,4 @@
 
 4. ~~Implement errors on fm through either jackknife or bootstrap resampling.~~ Bootstrap done. Needs testing.
 
-5. Carl :- Implement odds cut for whole sample (as done in Lopez-Sanjuan). Either need to create function which goes through and calculates the odds for all the galaxies and then applies that mask to the full and initial sample lists before any of the matching is done. OR - make a separate function/class within the module which outputs a boolean array, which we then give as input to a Pairs class.
+5. ~~Carl :- Implement odds cut for whole sample (as done in Lopez-Sanjuan). Either need to create function which goes through and calculates the odds for all the galaxies and then applies that mask to the full and initial sample lists before any of the matching is done. OR - make a separate function/class within the module which outputs a boolean array, which we then give as input to a Pairs class.~~
