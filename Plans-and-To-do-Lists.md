@@ -17,4 +17,4 @@
 5. ~~Carl :- Implement odds cut for whole sample (as done in Lopez-Sanjuan). Either need to create function which goes through and calculates the odds for all the galaxies and then applies that mask to the full and initial sample lists before any of the matching is done. OR - make a separate function/class within the module which outputs a boolean array, which we then give as input to a Pairs class.~~
 
 6. Weight pairs of galaxies by the fraction of 1:4 search area covered by the mass completeness limit of the survey.
-   - _Implement Eq. 20 of Patton et al. (2000)_
+   - _Implement Eq. 20, 24 of Patton et al. (2000)_
