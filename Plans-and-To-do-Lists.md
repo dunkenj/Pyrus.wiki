@@ -1,5 +1,12 @@
 # Things to-do (either of us)
 
++ Enforce and interpolate the M(z) and P(z) to be on the same redshift grid.
++ Implement SAM input and document required format.
++ Are there any parts of the code we can speed up using multiprocessing or vectorisation?
++ Complete and polish documentation.
+
+***
+
 1. Tidy up mask functions: 
    - ~~Fix inputs to whatever preferred usage.~~
    - ~~Make function which calls all of the other mask functions.~~
